@@ -10,7 +10,7 @@ let package = Package(
         .executable(name: "impeccable-lint", targets: ["ImpeccableLint"])
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "510.0.0")
+        .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "604.0.0")
     ],
     targets: [
         .executableTarget(
